@@ -27,3 +27,11 @@ sample-web-project/
 4. Add a task and try completing or deleting it.
 
 No installation or build tools are required.
+
+
+
+This is my first GitHub repository For DevOps.
+
+I am learning Git and GitHub.
+
+I have successfully modified my project files.
