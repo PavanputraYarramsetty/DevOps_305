@@ -1,0 +1,33 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Task Tracker</title>
+  <link rel="stylesheet" href="style.css">
+</head>
+<body>
+  <main class="container">
+    <header>
+      <p class="eyebrow">MY PRODUCTIVITY</p>
+      <h1>Task Tracker</h1>
+      <p class="subtitle">A simple place to keep track of what you need to do.</p>
+    </header>
+
+    <form id="task-form">
+      <input id="task-input" type="text" placeholder="Enter a task..." aria-label="New task" required>
+      <button type="submit">Add task</button>
+    </form>
+
+    <section class="task-section">
+      <div class="section-heading">
+        <h2>Your tasks</h2>
+        <span id="task-count">0 tasks</span>
+      </div>
+      <ul id="task-list"></ul>
+      <p id="empty-message">No tasks yet. Add one above to get started!</p>
+    </section>
+  </main>
+  <script src="script.js"></script>
+</body>
+</html>
